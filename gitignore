@@ -1,0 +1,31 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# Word files: only the PDF report goes on GitHub
+*.docx
+~$*
+
+# Data, elevation, model weights and results (the notebook recreates these)
+sen1floods11/
+S1Hand/
+LabelHand/
+S2Hand/
+DEM/
+checkpoints/
+results/
+*.tif
+*.npz
+*.pt
+*.pth
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
