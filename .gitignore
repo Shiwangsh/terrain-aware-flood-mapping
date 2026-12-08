@@ -4,6 +4,7 @@
 # Word files: only the PDF report goes on GitHub
 *.docx
 ~$*
+*.tmp
 
 # Data, elevation, model weights and results (the notebook recreates these)
 sen1floods11/
